@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <main class="stopwatch" aria-label="Stopwatch">
+      <h1 class="title">⏱️ Stopwatch</h1>
+      <label for="display" class="visually-hidden">Elapsed time</label>
+      <div class="display" id="display" aria-live="polite">00:00:00.00</div>
+      <div class="controls">
+        <button id="startBtn" class="btn start">Start</button>
+        <button id="stopBtn" class="btn stop">Stop</button>
+        <button id="resetBtn" class="btn reset">Reset</button>
+      </div>
+      <!-- Optional: Lap and Theme Toggle buttons can go here -->
+    </main>
+  </div>
+  <footer>
+    <small>Made with ❤️ for AltSchool Project</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
